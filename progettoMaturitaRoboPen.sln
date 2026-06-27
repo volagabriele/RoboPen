@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "progettoMaturitaRoboPen", "progettoMaturitaRoboPen\progettoMaturitaRoboPen.csproj", "{BF32DD76-0564-44D1-9363-1BA0D31E283D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF32DD76-0564-44D1-9363-1BA0D31E283D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF32DD76-0564-44D1-9363-1BA0D31E283D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF32DD76-0564-44D1-9363-1BA0D31E283D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF32DD76-0564-44D1-9363-1BA0D31E283D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D0FC154-2C89-4EC5-AC99-074E57FBD1AD}
+	EndGlobalSection
+EndGlobal
